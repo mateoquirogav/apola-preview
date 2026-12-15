@@ -37,23 +37,19 @@ button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
 .bar b{font-weight:700}
 @keyframes tk{to{transform:translateX(-50%)}}
 header{position:sticky;top:0;z-index:50;padding:10px 12px;transition:background .3s}
-header.sc{background:rgba(255,255,255,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
-header.sc .hd,header.sc .seg{box-shadow:none}
-.hd{max-width:1240px;margin:0 auto;height:58px;border-radius:16px;background:rgba(255,255,255,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(0,0,0,.08);display:flex;align-items:center;padding:0 12px;gap:8px}
+header.sc .hd{background:rgba(255,255,255,.95)}
+.hd{max-width:1240px;margin:0 auto;height:58px;border-radius:999px;background:rgba(255,255,255,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(0,0,0,.08);display:flex;align-items:center;padding:0 10px 0 14px;gap:8px}
 .logo{display:block;height:36px;width:auto}
 .logo img{height:100%;width:auto;object-fit:contain}
 .hd nav{display:none;gap:24px;margin-left:30px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .hd nav a.on{color:var(--sea2)}
 .hd .ic{margin-left:auto;display:flex;gap:4px}
-.hd .ic button{width:40px;height:40px;display:grid;place-items:center;border-radius:12px}
+.hd .ic button{width:40px;height:40px;display:grid;place-items:center;border-radius:50%}
 .hd .ic svg{width:21px;height:21px}
-.seg{max-width:1240px;margin:8px auto 0;display:flex;background:rgba(255,255,255,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:999px;padding:4px;box-shadow:0 6px 24px rgba(0,0,0,.07);width:fit-content}
-.seg a{padding:8px 16px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
-.seg a.on{background:var(--sea);color:#fff}
-@media(min-width:900px){.hd nav{display:flex}.burger{display:none!important}.seg{display:none}.logo{height:40px}}
+@media(min-width:900px){.hd nav{display:flex}.burger{display:none!important}.logo{height:40px}}
 
 /* 2 · hero */
-.hero{position:relative;margin:-122px 0 0;height:100svh;min-height:620px;max-height:920px;overflow:hidden;background:var(--sand)}
+.hero{position:relative;margin:-78px 0 0;height:100svh;min-height:620px;max-height:920px;overflow:hidden;background:var(--sand)}
 .hero picture,.hero img{position:absolute;inset:0}
 .hero img{object-position:50% 40%}
 .hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(10,20,24,.62))}
@@ -88,18 +84,14 @@ header.sc .hd,header.sc .seg{box-shadow:none}
 .ben span{font-size:12px;color:var(--mut);line-height:1.35}
 @media(min-width:900px){.bens{grid-template-columns:repeat(4,1fr);gap:16px}.ben{padding:22px}}
 
-/* 5 · problema solución */
-.ps{display:grid;gap:22px;align-items:center}
-.ps .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;position:relative;background:var(--sand)}
-.ps .ph .tag{position:absolute;background:#fff;border-radius:999px;padding:7px 13px;font-size:12px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.14)}
-.ps .ph .t1{left:12px;top:34%}.ps .ph .t2{right:12px;top:62%}
-.vs{display:grid;gap:10px;margin-top:18px}
-.vs div{border-radius:16px;padding:16px 16px 16px 48px;position:relative;font-size:14px}
-.vs div:before{position:absolute;left:16px;top:15px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
-.vs .no{background:var(--sand)}.vs .no:before{content:"✕";background:#fff;color:#999}
-.vs .si{background:var(--seal)}.vs .si:before{content:"✓";background:var(--sea);color:#fff}
-.vs b{display:block;margin-bottom:2px}
-@media(min-width:900px){.ps{grid-template-columns:1fr 1fr;gap:56px}}
+/* 5 · problema solución: texto izq + video der, también en celular */
+.ps{display:grid;grid-template-columns:1fr 42%;gap:14px;align-items:center}
+.ps .h2{font-size:clamp(21px,6vw,50px)}
+.ps .lead{font-size:13px;line-height:1.45}
+.ps .btn{margin-top:14px;height:44px;padding:0 18px;font-size:13px}
+.pv{border-radius:16px;overflow:hidden;aspect-ratio:9/16;background:var(--sand)}
+.pv video{width:100%;height:100%;object-fit:cover;display:block}
+@media(min-width:900px){.ps{grid-template-columns:1fr 340px;gap:64px;max-width:980px}.ps .lead{font-size:16px}.ps .btn{height:50px;padding:0 26px;font-size:14px}}
 
 /* 6 · formas */
 .acts{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:18px;scrollbar-width:none;margin:0 -18px;padding:0 18px}
@@ -148,25 +140,6 @@ header.sc .hd,header.sc .seg{box-shadow:none}
 .bkhero h2{font-size:clamp(30px,9.2vw,90px)}
 .bkhero p{margin:10px 0 16px;max-width:440px;font-size:14px}
 @media(min-width:900px){.bkhero{aspect-ratio:21/9}.bkhero .tx{left:40px;bottom:40px}}
-
-/* armá tu conjunto */
-.combos{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:18px;scrollbar-width:none;margin:0 -18px;padding:0 18px 4px}
-.combos::-webkit-scrollbar{display:none}
-.cb{flex:0 0 86%;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px}
-.cb .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
-.cb .two div{border-radius:12px;overflow:hidden;aspect-ratio:3/4;position:relative}
-.cb .two img{object-position:50% 25%}
-.cb .two span{position:absolute;left:8px;bottom:8px;background:#fff;border-radius:999px;font-size:10px;font-weight:700;padding:4px 9px}
-.cb h4{font-size:15px;margin:12px 0 8px}
-.cb .sz{display:grid;gap:6px;font-size:12px;color:var(--mut)}
-.cb .sz .op{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:6px}
-.cb .sz .op button{height:34px;border:1px solid var(--line);border-radius:8px;font-size:11px;font-weight:600;color:var(--ink)}
-.cb .sz .op button.on{background:var(--sea);border-color:var(--sea);color:#fff}
-.cb .tot{display:flex;align-items:flex-end;justify-content:space-between;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
-.cb .tot b{font-size:18px;display:block}
-.cb .tot small{font-size:12px;color:var(--sea);font-weight:600}
-.cb .tot .btn{height:44px;padding:0 18px;font-size:13px;white-space:nowrap}
-@media(min-width:900px){.combos{margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}}
 
 /* por qué */
 .why{display:grid;grid-template-columns:1fr 1fr;gap:10px}
@@ -250,7 +223,6 @@ footer .px{margin-top:26px;font-size:11px;color:#9fb6bc}
       <button aria-label="Carrito" onclick="toast('Tu carrito está vacío')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></button>
     </div>
   </div>
-  <div class="seg"><a href="#banio" class="on" data-s>Trajes de baño</a><a href="#active" data-s>Activewear</a></div>
 </header>
 
 <!-- Banner principal -->
@@ -288,19 +260,13 @@ footer .px{margin-top:26px;font-size:11px;color:#9fb6bc}
 <!-- Problema → solución -->
 <section class="sec">
   <div class="wrap ps">
-    <div class="ph"><img src="img/p45.jpg" alt="Corpiño y bombacha en talles distintos" loading="lazy" style="object-position:50% 25%"><span class="tag t1">Arriba · L</span><span class="tag t2">Abajo · M</span></div>
-    <div>
-      <span class="kick">Lo que nos pasa a todas</span>
+    <div class="pt">
+      <span class="kick">Cada prenda, por separado</span>
       <h2 class="h2 dsp">¿Arriba sos un talle <span class="ser">y abajo</span> otro?</h2>
-      <p class="lead">Comprar bikini no debería ser resignarse: que el corpiño te quede bien y la bombacha no, o al revés. Por eso en Apola cada parte se compra por separado.</p>
-      <div class="vs">
-        <div class="no"><b>Antes</b>Conjuntos cerrados en un solo talle que nunca te quedan bien de los dos lados.</div>
-        <div class="si"><b>Con Apola</b>Elegís el corpiño y la bombacha por separado, en hasta 5 talles cada uno.</div>
-        <div class="no"><b>Antes</b>Te gusta un modelo de arriba y otro de abajo, pero no vienen juntos.</div>
-        <div class="si"><b>Con Apola</b>Combinás modelos, colores y texturas a tu gusto: armás tu propia bikini.</div>
-      </div>
-      <a class="btn dark" href="#conjunto" style="margin-top:22px">Armá tu bikini</a>
+      <p class="lead">En Apola cada prenda se vende de forma individual: elegís el corpiño y la bombacha en tu talle, hasta 5 talles.</p>
+      <a class="btn dark" href="#rBk">Elegí tus prendas</a>
     </div>
+    <div class="pv"><video src="vid/ps.mp4" poster="vid/ps.jpg" autoplay muted loop playsinline preload="metadata"></video></div>
   </div>
 </section>
 
@@ -322,8 +288,6 @@ footer .px{margin-top:26px;font-size:11px;color:#9fb6bc}
     <div class="head-row" style="margin-top:48px"><div><span class="kick">Trajes de baño</span><h2 class="h2 dsp">Los más <span class="ser">elegidos</span></h2></div><div class="nav-ar"><button data-r="rBk" data-d="-1">←</button><button data-r="rBk" data-d="1">→</button></div></div>
     <div class="rail" id="rBk"></div>
 
-    <div class="head-row" id="conjunto" style="margin-top:52px;scroll-margin-top:130px"><div><span class="kick">Hasta 5 talles</span><h2 class="h2 dsp">Armá <span class="ser">tu</span> bikini</h2><p class="lead">Elegí el talle de arriba y el de abajo por separado. Te mostramos el total al instante.</p></div></div>
-    <div class="combos" id="combos"></div>
   </div>
 </section>
 
@@ -363,7 +327,7 @@ footer .px{margin-top:26px;font-size:11px;color:#9fb6bc}
 <section class="sec">
   <div class="wrap com">
     <div><span class="kick">@apola.sw</span><h2 class="h2 dsp">Sumate <span class="ser">a la</span> comunidad</h2><p class="lead">Lanzamientos antes que nadie, el detrás de escena de cada campaña y looks para inspirarte.</p>
-      <div class="nums" style="margin-top:18px"><div><b>5</b><span>talles por prenda</span></div><div><b>10%</b><span>OFF con transferencia</span></div><div><b>3 y 6</b><span>cuotas sin interés</span></div><div><b>$150K</b><span>envío gratis desde</span></div></div>
+      <div class="nums" style="margin-top:18px"><div><b>+7K</b><span>seguidoras en Instagram</span></div><div><b>10%</b><span>OFF con transferencia</span></div><div><b>3 y 6</b><span>cuotas sin interés</span></div><div><b>$150K</b><span>envío gratis desde</span></div></div>
       <a class="btn ink" href="#" style="margin-top:18px" onclick="toast('Abre el Instagram de Apola');return false">Seguinos en Instagram</a>
     </div>
     <div class="igg"><div><img src="img/h-827000.jpg" alt="" loading="lazy"></div><div><img src="img/h-641871.jpg" alt="" loading="lazy"></div><div><img src="img/p26.jpg" alt="" loading="lazy"></div><div><img src="img/h-i88620.jpg" alt="" loading="lazy"></div><div><img src="img/p22.jpg" alt="" loading="lazy"></div><div><img src="img/p56.jpg" alt="" loading="lazy"></div></div>
@@ -436,15 +400,6 @@ $('#rBk').innerHTML=bk.map(card).join('');
 const drawAc=t=>{$('#rAc').innerHTML=ac.filter(x=>t==='all'||x.c===t).map(card).join('');$('#rAc').scrollLeft=0};
 drawAc('all');
 document.querySelectorAll('#tabsAc button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabsAc button').forEach(o=>o.classList.toggle('on',o===b));drawAc(b.dataset.t)});
-const combos=[
- {n:'Filipa coffe',a:['Corpiño',59900,'img/p56.jpg'],b:['Bombacha',45900,'img/p57.jpg']},
- {n:'Bruma barolo',a:['Corpiño',47500,'img/p58.jpg'],b:['Bombacha',39900,'img/p59.jpg']},
- {n:'Kai textura cappuchino',a:['Corpiño',53900,'img/p39.jpg'],b:['Bombacha',45900,'img/p40.jpg']}
-];
-const szRow=(lab,k,i)=>`<span>${lab}</span><div class="op">${T5.split(' ').map(t=>`<button class="${t==(k==='a'?'L':'M')?'on':''}" data-c="${i}" data-k="${k}">${t}</button>`).join('')}</div>`;
-$('#combos').innerHTML=combos.map((c,i)=>{const tot=c.a[1]+c.b[1];return `<div class="cb"><div class="two"><div><img src="${c.a[2]}" alt="" loading="lazy"><span>${c.a[0]}</span></div><div><img src="${c.b[2]}" alt="" loading="lazy"><span>${c.b[0]}</span></div></div><h4>Bikini ${c.n}</h4><p style="font-size:12px;color:var(--mut);margin:-4px 0 10px">Corpiño ${fmt(c.a[1])} + bombacha ${fmt(c.b[1])}</p><div class="sz">${szRow('Talle de arriba','a',i)}${szRow('Talle de abajo','b',i)}</div><div class="tot"><div><b>${fmt(tot)}</b><small>${fmt(tot*.9)} con transferencia</small></div><button class="btn dark" onclick="cbAdd(${i})">Agregar</button></div></div>`}).join('');
-document.querySelectorAll('.cb .op button').forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll('button').forEach(o=>o.classList.toggle('on',o===b))});
-function cbAdd(i){const cb=document.querySelectorAll('.cb')[i];const s=[...cb.querySelectorAll('.op')].map(o=>o.querySelector('.on').textContent);toast(`Bikini ${combos[i].n} · arriba ${s[0]} · abajo ${s[1]}`)}
 const tk=['<b>10% OFF</b> con transferencia','<b>3 y 6 cuotas</b> sin interés','<b>Envío gratis</b> desde $150.000','<b>Hasta 5 talles:</b> combiná arriba y abajo','<b>Nueva colección</b> Fresca SS27'];
 $('#tk').innerHTML=[...tk,...tk,...tk,...tk].map(t=>`<span>${t}</span>`).join('');
 const ts=[
@@ -460,7 +415,7 @@ $('#tst').innerHTML=[...ts,...ts].map(tc).join('');
 document.querySelectorAll('.nav-ar button').forEach(b=>b.onclick=()=>{const r=document.getElementById(b.dataset.r);r.scrollBy({left:r.clientWidth*.75*b.dataset.d,behavior:'smooth'})});
 let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2000)}
 const hdr=document.querySelector('header');addEventListener('scroll',()=>hdr.classList.toggle('sc',scrollY>innerHeight*.6),{passive:true});
-const segs=document.querySelectorAll('[data-s]'),navs=document.querySelectorAll('.hd nav a');
+const segs=[],navs=document.querySelectorAll('.hd nav a');
 new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id='#'+e.target.id;segs.forEach(s=>s.classList.toggle('on',s.getAttribute('href')===id));navs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===id&&a.textContent!=='Indumentaria'))}}),{rootMargin:'-45% 0px -50% 0px'}).observe($('#banio'));
 new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){segs.forEach(s=>s.classList.toggle('on',s.getAttribute('href')==='#active'));navs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#active'&&a.textContent==='Activewear'))}}),{rootMargin:'-45% 0px -50% 0px'}).observe($('#active'));
 </script>
