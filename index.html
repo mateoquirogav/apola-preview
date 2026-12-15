@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Apola by the sea · Vista previa PRAXIS</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,700;125,800&family=Montserrat:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1D1916;--mut:#6F665E;--sand:#F5F0E9;--sand2:#EBE3D8;--sea:#37545E;--sea2:#5E7D86;--seal:#E3ECEE;--coffee:#5A3E2E;--line:#E5DDD2;--r:18px}
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-text-size-adjust:100%}
+body{font-family:Montserrat,sans-serif;color:var(--ink);background:#fff;font-size:15px;line-height:1.5;touch-action:manipulation;overflow-x:hidden}
+img{display:block;width:100%;height:100%;object-fit:cover}
+a{color:inherit;text-decoration:none}
+button{font:inherit;cursor:pointer;border:0;background:none;color:inherit}
+.dsp{font-family:Archivo,Montserrat,sans-serif;font-stretch:125%;font-weight:800;letter-spacing:-.01em;text-transform:uppercase;line-height:.95}
+.ser{font-family:'Instrument Serif',serif;font-style:italic;font-weight:400;text-transform:none;letter-spacing:0}
+.wrap{max-width:1240px;margin:0 auto;padding:0 18px}
+.sec{padding:56px 0}
+.kick{font-size:11px;font-weight:700;letter-spacing:.18em;text-transform:uppercase;color:var(--sea2)}
+.h2{font-size:clamp(26px,7vw,46px);margin:8px 0 10px}
+.h2 .ser{font-size:1.12em;color:var(--sea)}
+.lead{color:var(--mut);max-width:560px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;height:50px;padding:0 26px;border-radius:999px;font-weight:600;font-size:14px;letter-spacing:.02em;transition:transform .2s,background .2s}
+.btn:active{transform:scale(.97)}
+.btn.dark{background:var(--sea);color:#fff}.btn.dark:hover{background:#2a434b}
+.btn.ink{background:var(--ink);color:#fff}
+.btn.light{background:rgba(255,255,255,.9);color:var(--ink);backdrop-filter:blur(8px)}
+.head-row{display:flex;align-items:flex-end;justify-content:space-between;gap:16px;margin-bottom:22px}
+.head-row a.more{font-size:13px;font-weight:600;border-bottom:1.5px solid;white-space:nowrap;padding-bottom:2px}
+
+/* 1 · barra + header */
+.bar{background:var(--sea);color:#fff;font-size:12px;height:34px;overflow:hidden;display:flex;align-items:center}
+.bar .tk{display:flex;gap:48px;white-space:nowrap;animation:tk 28s linear infinite;padding-left:20px}
+.bar b{font-weight:700}
+@keyframes tk{to{transform:translateX(-50%)}}
+header{position:sticky;top:0;z-index:50;padding:10px 12px;transition:background .3s}
+header.sc{background:rgba(255,255,255,.93);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);box-shadow:0 1px 0 var(--line)}
+header.sc .hd,header.sc .seg{box-shadow:none}
+.hd{max-width:1240px;margin:0 auto;height:58px;border-radius:16px;background:rgba(255,255,255,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);box-shadow:0 6px 24px rgba(0,0,0,.08);display:flex;align-items:center;padding:0 12px;gap:8px}
+.logo{display:block;height:36px;width:auto}
+.logo img{height:100%;width:auto;object-fit:contain}
+.hd nav{display:none;gap:24px;margin-left:30px;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.hd nav a.on{color:var(--sea2)}
+.hd .ic{margin-left:auto;display:flex;gap:4px}
+.hd .ic button{width:40px;height:40px;display:grid;place-items:center;border-radius:12px}
+.hd .ic svg{width:21px;height:21px}
+.seg{max-width:1240px;margin:8px auto 0;display:flex;background:rgba(255,255,255,.84);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-radius:999px;padding:4px;box-shadow:0 6px 24px rgba(0,0,0,.07);width:fit-content}
+.seg a{padding:8px 16px;border-radius:999px;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase}
+.seg a.on{background:var(--sea);color:#fff}
+@media(min-width:900px){.hd nav{display:flex}.burger{display:none!important}.seg{display:none}.logo{height:40px}}
+
+/* 2 · hero */
+.hero{position:relative;margin:-122px 0 0;height:100svh;min-height:620px;max-height:920px;overflow:hidden;background:var(--sand)}
+.hero picture,.hero img{position:absolute;inset:0}
+.hero img{object-position:50% 40%}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 35%,rgba(10,20,24,.62))}
+.hero .tx{position:absolute;left:0;right:0;bottom:0;z-index:2;color:#fff;padding:0 18px 34px;max-width:1240px;margin:0 auto}
+.hero h1{font-size:clamp(32px,9.4vw,88px)}
+.hero h1 .ser{display:block;font-size:.62em;line-height:1;margin-bottom:4px}
+.hero p{margin:12px 0 22px;font-size:16px;max-width:430px}
+.hero .bts{display:flex;gap:10px;flex-wrap:wrap}
+.hero .bts .btn{flex:1;min-width:140px}
+@media(min-width:900px){.hero{margin-top:-78px}.hero .bts .btn{flex:0;white-space:nowrap}.hero img{object-position:50% 60%}}
+
+/* 3 · dos mundos */
+.mundos{display:grid;grid-template-columns:1fr;gap:12px}
+.mundo{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/3.7;background:var(--sand)}
+.mundo img{transition:transform .8s}
+.mundo:hover img{transform:scale(1.04)}
+.mundo:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 35%,rgba(10,20,24,.6))}
+.mundo .in{position:absolute;left:16px;right:16px;bottom:16px;z-index:2;color:#fff}
+.mundo .n{font-size:11px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;opacity:.88}
+.mundo h3{font-size:clamp(26px,7.4vw,56px);margin:4px 0 6px}
+.mundo p{font-size:13px;opacity:.94;margin-bottom:12px;max-width:310px}
+.mundo .chips{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}
+.mundo .chips span{font-size:11px;font-weight:600;border:1px solid rgba(255,255,255,.6);border-radius:999px;padding:4px 10px}
+.mundo .go{display:inline-flex;align-items:center;gap:6px;background:#fff;color:var(--ink);border-radius:999px;padding:10px 16px;font-size:12px;font-weight:700}
+@media(min-width:700px){.mundos{grid-template-columns:1fr 1fr;gap:16px}.mundo{aspect-ratio:4/5}.mundo .in{left:28px;bottom:28px}}
+
+/* 4 · beneficios */
+.bens{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ben{background:var(--sand);border-radius:16px;padding:16px 14px;display:flex;flex-direction:column;gap:8px}
+.ben svg{width:26px;height:26px;color:var(--sea)}
+.ben b{font-size:14px;line-height:1.25}
+.ben span{font-size:12px;color:var(--mut);line-height:1.35}
+@media(min-width:900px){.bens{grid-template-columns:repeat(4,1fr);gap:16px}.ben{padding:22px}}
+
+/* 5 · problema solución */
+.ps{display:grid;gap:22px;align-items:center}
+.ps .ph{border-radius:var(--r);overflow:hidden;aspect-ratio:4/5;position:relative;background:var(--sand)}
+.ps .ph .tag{position:absolute;background:#fff;border-radius:999px;padding:7px 13px;font-size:12px;font-weight:700;box-shadow:0 6px 18px rgba(0,0,0,.14)}
+.ps .ph .t1{left:12px;top:34%}.ps .ph .t2{right:12px;top:62%}
+.vs{display:grid;gap:10px;margin-top:18px}
+.vs div{border-radius:16px;padding:16px 16px 16px 48px;position:relative;font-size:14px}
+.vs div:before{position:absolute;left:16px;top:15px;width:22px;height:22px;border-radius:50%;display:grid;place-items:center;font-size:12px;font-weight:700}
+.vs .no{background:var(--sand)}.vs .no:before{content:"✕";background:#fff;color:#999}
+.vs .si{background:var(--seal)}.vs .si:before{content:"✓";background:var(--sea);color:#fff}
+.vs b{display:block;margin-bottom:2px}
+@media(min-width:900px){.ps{grid-template-columns:1fr 1fr;gap:56px}}
+
+/* 6 · formas */
+.acts{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:18px;scrollbar-width:none;margin:0 -18px;padding:0 18px}
+.acts::-webkit-scrollbar{display:none}
+.act{flex:0 0 40%;scroll-snap-align:start;position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4}
+.act img{object-position:50% 25%}
+.act:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 55%,rgba(10,20,24,.55))}
+.act span{position:absolute;left:12px;bottom:12px;z-index:2;color:#fff;font-family:Archivo,sans-serif;font-stretch:125%;font-weight:800;font-size:14px;text-transform:uppercase}
+@media(min-width:900px){.acts{margin:0;padding:0;display:grid;grid-template-columns:repeat(6,1fr);overflow:visible}.act{flex:auto}}
+
+/* tarjetas */
+.rail{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:18px;scrollbar-width:none;margin:0 -18px;padding:0 18px 4px}
+.rail::-webkit-scrollbar{display:none}
+.card{flex:0 0 66%;scroll-snap-align:start;min-width:0}
+@media(min-width:600px){.card{flex-basis:40%}}
+@media(min-width:1000px){.card{flex-basis:calc(25% - 9px)}.rail{margin:0;padding:0 0 4px;scroll-padding-left:0}}
+.card .im{position:relative;border-radius:16px;overflow:hidden;aspect-ratio:3/4;background:var(--sand)}
+.card .im img{transition:transform .6s;object-position:50% 20%}
+.card:hover .im img{transform:scale(1.04)}
+.card .badge{position:absolute;top:10px;left:10px;background:#fff;border-radius:999px;font-size:10px;font-weight:700;padding:5px 10px;letter-spacing:.04em}
+.card .badge.r{background:var(--sea);color:#fff}
+.card .add{position:absolute;right:10px;bottom:10px;width:40px;height:40px;border-radius:50%;background:#fff;display:grid;place-items:center;box-shadow:0 4px 14px rgba(0,0,0,.14)}
+.card .add svg{width:18px;height:18px}
+.card .tl{display:flex;gap:4px;margin:10px 0 6px;flex-wrap:wrap}
+.card .tl i{font-style:normal;font-size:10px;font-weight:600;border:1px solid var(--line);border-radius:6px;padding:2px 6px;color:var(--mut)}
+.card h4{font-size:14px;font-weight:600;line-height:1.3}
+.card .pr{font-size:15px;font-weight:700;margin-top:3px}
+.card .tr{display:flex;align-items:center;gap:6px;margin-top:6px;background:var(--seal);border-radius:10px;padding:6px 9px;font-size:12px}
+.card .tr b{font-size:13px}
+.card .tr small{margin-left:auto;font-weight:700;color:var(--sea);font-size:11px}
+.card .cu{font-size:12px;color:var(--mut);margin-top:5px}
+.nav-ar{display:none;gap:8px}
+.nav-ar button{width:42px;height:42px;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center}
+@media(min-width:1000px){.nav-ar{display:flex}}
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 -18px 18px;padding:0 18px}
+.tabs::-webkit-scrollbar{display:none}
+.tabs button{white-space:nowrap;border:1.5px solid var(--ink);border-radius:999px;padding:8px 16px;font-size:12px;font-weight:600}
+.tabs button.on{background:var(--ink);color:#fff}
+@media(min-width:900px){.tabs{margin:0 0 18px;padding:0}}
+
+/* mundo trajes de baño */
+.bk{background:linear-gradient(180deg,var(--seal) 0%,#fff 100%)}
+.bkhero{position:relative;border-radius:var(--r);overflow:hidden;aspect-ratio:4/5.4;margin-bottom:26px}
+.bkhero:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 45%,rgba(10,20,24,.62))}
+.bkhero .tx{position:absolute;left:18px;right:18px;bottom:22px;z-index:2;color:#fff}
+.bkhero h2{font-size:clamp(30px,9.2vw,90px)}
+.bkhero p{margin:10px 0 16px;max-width:440px;font-size:14px}
+@media(min-width:900px){.bkhero{aspect-ratio:21/9}.bkhero .tx{left:40px;bottom:40px}}
+
+/* armá tu conjunto */
+.combos{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-padding-left:18px;scrollbar-width:none;margin:0 -18px;padding:0 18px 4px}
+.combos::-webkit-scrollbar{display:none}
+.cb{flex:0 0 86%;scroll-snap-align:start;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:12px}
+.cb .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.cb .two div{border-radius:12px;overflow:hidden;aspect-ratio:3/4;position:relative}
+.cb .two img{object-position:50% 25%}
+.cb .two span{position:absolute;left:8px;bottom:8px;background:#fff;border-radius:999px;font-size:10px;font-weight:700;padding:4px 9px}
+.cb h4{font-size:15px;margin:12px 0 8px}
+.cb .sz{display:grid;gap:6px;font-size:12px;color:var(--mut)}
+.cb .sz .op{display:grid;grid-template-columns:repeat(5,1fr);gap:5px;margin-bottom:6px}
+.cb .sz .op button{height:34px;border:1px solid var(--line);border-radius:8px;font-size:11px;font-weight:600;color:var(--ink)}
+.cb .sz .op button.on{background:var(--sea);border-color:var(--sea);color:#fff}
+.cb .tot{display:flex;align-items:flex-end;justify-content:space-between;margin-top:12px;padding-top:12px;border-top:1px solid var(--line)}
+.cb .tot b{font-size:18px;display:block}
+.cb .tot small{font-size:12px;color:var(--sea);font-weight:600}
+.cb .tot .btn{height:44px;padding:0 18px;font-size:13px;white-space:nowrap}
+@media(min-width:900px){.combos{margin:0;padding:0;display:grid;grid-template-columns:repeat(3,1fr);overflow:visible}}
+
+/* por qué */
+.why{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.wc{background:var(--sand);border-radius:16px;padding:18px 14px}
+.wc .n{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:800;font-size:13px;color:var(--sea2)}
+.wc b{display:block;font-size:15px;margin:10px 0 4px;line-height:1.25}
+.wc p{font-size:12.5px;color:var(--mut);line-height:1.45}
+.wc.big{grid-column:1/-1;background:var(--sea);color:#fff;display:grid;grid-template-columns:1fr 116px;gap:14px;align-items:center;padding:18px}
+.wc.big .n{color:#bcd2d8}
+.wc.big p{color:#d9e5e8}
+.wc.big .ph{border-radius:12px;overflow:hidden;aspect-ratio:3/4}
+@media(min-width:900px){.why{grid-template-columns:repeat(3,1fr);gap:16px}.wc{padding:26px}.wc.big{grid-column:span 1;grid-row:span 2;grid-template-columns:1fr;align-content:end}.wc.big .ph{order:-1;aspect-ratio:4/3}}
+
+/* testimonios */
+.tst{overflow:hidden;margin:0 -18px}
+.tst .tk{display:flex;gap:12px;width:max-content;animation:tk 50s linear infinite;padding:4px 0}
+.tst:hover .tk{animation-play-state:paused}
+.tc{width:280px;background:#fff;border:1px solid var(--line);border-radius:16px;padding:18px;flex:0 0 auto}
+.tc .st{color:#C99A5B;letter-spacing:2px;font-size:14px}
+.tc p{font-size:13.5px;margin:8px 0 14px;line-height:1.5}
+.tc .who{display:flex;align-items:center;gap:10px;font-size:12px}
+.tc .who img{width:38px;height:38px;border-radius:10px;object-position:50% 20%}
+.tc .who b{display:block;font-size:13px}
+.tc .who span{color:var(--mut)}
+.rate{display:flex;align-items:center;gap:12px;margin-bottom:22px}
+.rate b{font-family:Archivo,sans-serif;font-stretch:125%;font-size:40px;font-weight:800}
+.rate span{font-size:12px;color:var(--mut);line-height:1.35}
+
+/* comunidad */
+.com{display:grid;gap:18px}
+.nums{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.nums div{border:1px solid var(--line);border-radius:16px;padding:16px}
+.nums b{font-family:Archivo,sans-serif;font-stretch:125%;font-weight:800;font-size:26px;display:block}
+.nums span{font-size:12px;color:var(--mut)}
+.igg{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.igg div{aspect-ratio:1;border-radius:10px;overflow:hidden}
+.igg img{object-position:50% 30%}
+@media(min-width:900px){.com{grid-template-columns:1fr 1fr;align-items:center;gap:48px}}
+
+/* faq + cta + pie */
+.faq{max-width:780px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0;font-weight:600;font-size:15px;cursor:pointer}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary:after{content:"+";font-size:22px;font-weight:400;transition:transform .25s}
+.faq details[open] summary:after{transform:rotate(45deg)}
+.faq details p{padding:0 0 18px;color:var(--mut);font-size:14px}
+.cta{position:relative;border-radius:var(--r);overflow:hidden;color:#fff;min-height:460px;display:flex;align-items:flex-end}
+.cta picture,.cta img{position:absolute;inset:0}
+.cta:after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,transparent 30%,rgba(10,20,24,.62))}
+.cta .tx{position:relative;z-index:2;padding:26px 20px}
+.cta h2{font-size:clamp(34px,10vw,72px)}
+.cta .bts{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+footer{background:var(--sea);color:#d3e0e3;padding:48px 0 110px;margin-top:56px;font-size:13px}
+footer .flogo{height:54px;width:auto;filter:brightness(0) invert(1)}
+footer .cols{display:grid;grid-template-columns:1fr 1fr;gap:26px;margin-top:28px}
+footer h5{color:#fff;font-size:11px;letter-spacing:.16em;text-transform:uppercase;margin-bottom:10px}
+footer li{list-style:none;margin:6px 0}
+footer .pay{display:flex;gap:6px;flex-wrap:wrap;margin-top:28px}
+footer .pay span{background:rgba(255,255,255,.1);border-radius:6px;padding:6px 10px;font-size:11px;font-weight:600}
+footer .px{margin-top:26px;font-size:11px;color:#9fb6bc}
+@media(min-width:900px){footer .cols{grid-template-columns:repeat(4,1fr)}footer{padding-bottom:48px}}
+.wa{position:fixed;right:16px;bottom:16px;z-index:60;width:56px;height:56px;border-radius:50%;background:#25D366;display:grid;place-items:center;box-shadow:0 8px 24px rgba(0,0,0,.2)}
+.wa svg{width:28px;height:28px;color:#fff}
+.toast{position:fixed;left:50%;bottom:86px;transform:translate(-50%,20px);opacity:0;background:var(--ink);color:#fff;border-radius:999px;padding:12px 20px;font-size:13px;font-weight:600;z-index:70;transition:.3s;pointer-events:none;white-space:nowrap}
+.toast.on{opacity:1;transform:translate(-50%,0)}
+@media(prefers-reduced-motion:reduce){.bar .tk,.tst .tk{animation:none}}
+</style>
+</head>
+<body>
+
+<!-- Barra de anuncios + encabezado -->
+<div class="bar"><div class="tk" id="tk"></div></div>
+<header>
+  <div class="hd">
+    <button class="burger" aria-label="Menú"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" width="22" height="22"><path d="M4 7h16M4 12h16M4 17h10"/></svg></button>
+    <a class="logo" href="#"><img src="img/logo.png" alt="Apola by the sea"></a>
+    <nav><a href="#banio" class="on">Trajes de baño</a><a href="#active">Activewear</a><a href="#active">Indumentaria</a><a href="#nuevo">New in</a><a href="#faq">Ayuda</a></nav>
+    <div class="ic">
+      <button aria-label="Buscar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4 4"/></svg></button>
+      <button aria-label="Carrito" onclick="toast('Tu carrito está vacío')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8z"/><path d="M9 8V6.5a3 3 0 0 1 6 0V8"/></svg></button>
+    </div>
+  </div>
+  <div class="seg"><a href="#banio" class="on" data-s>Trajes de baño</a><a href="#active" data-s>Activewear</a></div>
+</header>
+
+<!-- Banner principal -->
+<section class="hero">
+  <picture><source media="(min-width:900px)" srcset="img/h-323830.jpg"><img src="img/h-851674.jpg" alt="Apola by the sea · Fresca SS27" fetchpriority="high"></picture>
+  <div class="tx">
+    <span class="kick" style="color:#fff">Nueva colección · SS27</span>
+    <h1 class="dsp"><span class="ser">Fresca.</span>Del agua<br>al movimiento</h1>
+    <p>Trajes de baño y activewear para sentirte libre todo el verano. Combiná talles y modelos a tu gusto.</p>
+    <div class="bts"><a class="btn light" href="#banio">Trajes de baño</a><a class="btn dark" href="#active">Activewear</a></div>
+  </div>
+</section>
+
+<!-- Tus dos mundos -->
+<section class="sec" style="padding-top:36px">
+  <div class="wrap">
+    <div class="head-row"><div><span class="kick">Elegí por dónde empezar</span><h2 class="h2 dsp">Dos mundos,<br><span class="ser">una misma</span> marca</h2></div></div>
+    <div class="mundos">
+      <a class="mundo" href="#banio"><img src="img/h-192489.jpg" alt="Trajes de baño" loading="lazy" style="object-position:50% 30%"><div class="in"><span class="n">01 · Tienda</span><h3 class="dsp">Trajes de baño</h3><div class="chips"><span>Triángulos</span><span>Con aro</span><span>Colaless</span><span>Enteras</span></div><span class="go">Comprar →</span></div></a>
+      <a class="mundo" href="#active"><img src="img/p22.jpg" alt="Activewear e indumentaria" loading="lazy" style="object-position:50% 30%"><div class="in"><span class="n">02 · Tienda</span><h3 class="dsp">Activewear</h3><div class="chips"><span>Calzas &amp; bikers</span><span>Tops</span><span>Buzos</span><span>Joggings</span></div><span class="go">Comprar →</span></div></a>
+    </div>
+  </div>
+</section>
+
+<!-- Beneficios -->
+<section style="padding-bottom:8px">
+  <div class="wrap"><div class="bens">
+    <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="3" y="6" width="18" height="12" rx="2"/><path d="M3 10h18"/></svg><b>10% OFF</b><span>pagando con transferencia</span></div>
+    <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5v4.5l3 2"/></svg><b>3 y 6 cuotas</b><span>sin interés</span></div>
+    <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M3 7h11v9H3zM14 10h4l3 3v3h-7"/><circle cx="7" cy="17.5" r="1.7"/><circle cx="17" cy="17.5" r="1.7"/></svg><b>Envío gratis</b><span>desde $150.000, a todo el país</span></div>
+    <div class="ben"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 7h7v7H4zM13 10h7v7h-7z"/></svg><b>Hasta 5 talles</b><span>combinás arriba y abajo</span></div>
+  </div></div>
+</section>
+
+<!-- Problema → solución -->
+<section class="sec">
+  <div class="wrap ps">
+    <div class="ph"><img src="img/p45.jpg" alt="Corpiño y bombacha en talles distintos" loading="lazy" style="object-position:50% 25%"><span class="tag t1">Arriba · L</span><span class="tag t2">Abajo · M</span></div>
+    <div>
+      <span class="kick">Lo que nos pasa a todas</span>
+      <h2 class="h2 dsp">¿Arriba sos un talle <span class="ser">y abajo</span> otro?</h2>
+      <p class="lead">Comprar bikini no debería ser resignarse: que el corpiño te quede bien y la bombacha no, o al revés. Por eso en Apola cada parte se compra por separado.</p>
+      <div class="vs">
+        <div class="no"><b>Antes</b>Conjuntos cerrados en un solo talle que nunca te quedan bien de los dos lados.</div>
+        <div class="si"><b>Con Apola</b>Elegís el corpiño y la bombacha por separado, en hasta 5 talles cada uno.</div>
+        <div class="no"><b>Antes</b>Te gusta un modelo de arriba y otro de abajo, pero no vienen juntos.</div>
+        <div class="si"><b>Con Apola</b>Combinás modelos, colores y texturas a tu gusto: armás tu propia bikini.</div>
+      </div>
+      <a class="btn dark" href="#conjunto" style="margin-top:22px">Armá tu bikini</a>
+    </div>
+  </div>
+</section>
+
+<!-- Mundo trajes de baño -->
+<section class="sec bk" id="banio" style="scroll-margin-top:110px">
+  <div class="wrap">
+    <div class="bkhero"><picture><source media="(min-width:900px)" srcset="img/h-471795.jpg"><img src="img/h-135414.jpg" alt="Fresca SS27" loading="lazy"></picture><div class="tx"><span class="kick" style="color:#fff">Trajes de baño · SS27</span><h2 class="dsp">Libre, <span class="ser">en</span><br>movimiento</h2><p>Texturas propias, colores tierra y calces que no se corren. Cómo volver a sentir el verano.</p><a class="btn light" href="#rBk">Ver trajes de baño</a></div></div>
+
+    <div class="head-row" id="nuevo"><div><span class="kick">Trajes de baño</span><h2 class="h2 dsp">Elegí <span class="ser">tu</span> forma</h2></div><a class="more" href="#rBk">Ver todo</a></div>
+    <div class="acts">
+      <a class="act" href="#rBk"><img src="img/p0.jpg" alt="" loading="lazy"><span>Triángulos</span></a>
+      <a class="act" href="#rBk"><img src="img/p39.jpg" alt="" loading="lazy"><span>Tops</span></a>
+      <a class="act" href="#rBk"><img src="img/p12.jpg" alt="" loading="lazy"><span>Con aro</span></a>
+      <a class="act" href="#rBk"><img src="img/p38.jpg" alt="" loading="lazy"><span>Colaless</span></a>
+      <a class="act" href="#rBk"><img src="img/p6.jpg" alt="" loading="lazy"><span>Vedetinas</span></a>
+      <a class="act" href="#rBk"><img src="img/p55.jpg" alt="" loading="lazy" style="object-position:50% 40%"><span>Enteras</span></a>
+    </div>
+
+    <div class="head-row" style="margin-top:48px"><div><span class="kick">Trajes de baño</span><h2 class="h2 dsp">Los más <span class="ser">elegidos</span></h2></div><div class="nav-ar"><button data-r="rBk" data-d="-1">←</button><button data-r="rBk" data-d="1">→</button></div></div>
+    <div class="rail" id="rBk"></div>
+
+    <div class="head-row" id="conjunto" style="margin-top:52px;scroll-margin-top:130px"><div><span class="kick">Hasta 5 talles</span><h2 class="h2 dsp">Armá <span class="ser">tu</span> bikini</h2><p class="lead">Elegí el talle de arriba y el de abajo por separado. Te mostramos el total al instante.</p></div></div>
+    <div class="combos" id="combos"></div>
+  </div>
+</section>
+
+<!-- Activewear e indumentaria -->
+<section class="sec" id="active" style="scroll-margin-top:110px">
+  <div class="wrap">
+    <div class="head-row"><div><span class="kick">Activewear &amp; indumentaria</span><h2 class="h2 dsp">Para moverte <span class="ser">todo el</span> día</h2></div><div class="nav-ar"><button data-r="rAc" data-d="-1">←</button><button data-r="rAc" data-d="1">→</button></div></div>
+    <div class="tabs" id="tabsAc"><button class="on" data-t="all">Todo</button><button data-t="cal">Calzas &amp; bikers</button><button data-t="top">Tops</button><button data-t="buz">Buzos &amp; camperas</button><button data-t="pan">Joggings</button></div>
+    <div class="rail" id="rAc"></div>
+  </div>
+</section>
+
+<!-- Por qué elegir Apola -->
+<section class="sec" style="padding-top:8px">
+  <div class="wrap">
+    <span class="kick">¿Por qué Apola?</span><h2 class="h2 dsp">Lo que nos <span class="ser">hace</span><br>distintas</h2>
+    <div class="why" style="margin-top:22px">
+      <div class="wc big"><div><span class="n">01</span><b>Hasta 5 talles por prenda</b><p>Corpiño y bombacha por separado, para que cada parte te quede perfecta. Pensadas para cuerpos reales.</p></div><div class="ph"><img src="img/h-i12347.jpg" alt="" loading="lazy"></div></div>
+      <div class="wc"><span class="n">02</span><b>Texturas propias</b><p>Telas texturadas y metalizadas en colores tierra que no vas a ver en otro lado.</p></div>
+      <div class="wc"><span class="n">03</span><b>Envíos a todo el país</b><p>Gratis desde $150.000. Y estamos en Castelar.</p></div>
+      <div class="wc"><span class="n">04</span><b>Cambios sin vueltas</b><p>Si el talle no es, lo cambiás. Te guiamos paso a paso.</p></div>
+      <div class="wc"><span class="n">05</span><b>Chateá con nosotras</b><p>Te asesoramos con talles y combinaciones por WhatsApp.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Testimonios -->
+<section class="sec" style="background:var(--sand)">
+  <div class="wrap">
+    <span class="kick">Opiniones reales</span><h2 class="h2 dsp">Lo que dicen <span class="ser">nuestras</span><br>clientas</h2>
+    <div class="rate"><b>4,9</b><span><span style="color:#C99A5B;letter-spacing:2px">★★★★★</span><br>Clientas de todo el país</span></div>
+    <div class="tst"><div class="tk" id="tst"></div></div>
+  </div>
+</section>
+
+<!-- Comunidad -->
+<section class="sec">
+  <div class="wrap com">
+    <div><span class="kick">@apola.sw</span><h2 class="h2 dsp">Sumate <span class="ser">a la</span> comunidad</h2><p class="lead">Lanzamientos antes que nadie, el detrás de escena de cada campaña y looks para inspirarte.</p>
+      <div class="nums" style="margin-top:18px"><div><b>5</b><span>talles por prenda</span></div><div><b>10%</b><span>OFF con transferencia</span></div><div><b>3 y 6</b><span>cuotas sin interés</span></div><div><b>$150K</b><span>envío gratis desde</span></div></div>
+      <a class="btn ink" href="#" style="margin-top:18px" onclick="toast('Abre el Instagram de Apola');return false">Seguinos en Instagram</a>
+    </div>
+    <div class="igg"><div><img src="img/h-827000.jpg" alt="" loading="lazy"></div><div><img src="img/h-641871.jpg" alt="" loading="lazy"></div><div><img src="img/p26.jpg" alt="" loading="lazy"></div><div><img src="img/h-i88620.jpg" alt="" loading="lazy"></div><div><img src="img/p22.jpg" alt="" loading="lazy"></div><div><img src="img/p56.jpg" alt="" loading="lazy"></div></div>
+  </div>
+</section>
+
+<!-- Preguntas + cierre + pie -->
+<section class="sec" id="faq" style="padding-top:8px">
+  <div class="wrap">
+    <span class="kick">Ayuda</span><h2 class="h2 dsp">Preguntas frecuentes</h2>
+    <div class="faq" style="margin-top:10px">
+      <details><summary>¿Puedo comprar el corpiño y la bombacha en talles distintos?</summary><p>Sí. Cada parte se vende por separado y en hasta 5 talles, así combinás el talle y el modelo que mejor te queden.</p></details>
+      <details><summary>¿Cómo elijo mi talle?</summary><p>Cada producto tiene su guía de talles. Si estás entre dos, escribinos por WhatsApp y te asesoramos.</p></details>
+      <details><summary>¿Cuánto tarda el envío?</summary><p>Enviamos a todo el país. Superando los $150.000 el envío es gratis.</p></details>
+      <details><summary>¿Cómo funcionan los cambios?</summary><p>Podés cambiar tu prenda sin uso y con etiqueta. Mirá nuestra política de cambios y devoluciones o escribinos.</p></details>
+      <details><summary>¿Qué medios de pago aceptan?</summary><p>Transferencia con 10% OFF y tarjetas en 3 y 6 cuotas sin interés.</p></details>
+    </div>
+    <div class="cta" style="margin-top:44px"><picture><source media="(min-width:900px)" srcset="img/h-187438.jpg"><img src="img/h-827000.jpg" alt="" loading="lazy"></picture><div class="tx"><span class="ser" style="font-size:28px">tu verano empieza acá</span><h2 class="dsp">Sentite<br>fresca</h2><div class="bts"><a class="btn light" href="#banio">Trajes de baño</a><a class="btn dark" href="#active">Activewear</a></div></div></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <img class="flogo" src="img/logo.png" alt="Apola by the sea">
+    <p style="margin-top:12px;max-width:340px">Trajes de baño, activewear e indumentaria. Libre, en movimiento.</p>
+    <div class="cols">
+      <div><h5>Shop</h5><ul><li>New in</li><li>Trajes de baño</li><li>Activewear</li><li>Indumentaria</li><li>Last chance</li></ul></div>
+      <div><h5>Trajes de baño</h5><ul><li>Triángulos</li><li>Con aro</li><li>Colaless</li><li>Enteras</li></ul></div>
+      <div><h5>Ayuda</h5><ul><li>Cambios &amp; devoluciones</li><li>Guía de talles</li><li>Contacto</li></ul></div>
+      <div><h5>Apola</h5><ul><li>Arias 2610, Castelar</li><li>Instagram · @apola.sw</li><li>WhatsApp</li></ul></div>
+    </div>
+    <div class="pay"><span>Transferencia −10%</span><span>3 y 6 cuotas</span><span>Visa</span><span>Mastercard</span><span>Mercado Pago</span></div>
+    <p class="px">Vista previa de diseño · PRAXIS</p>
+  </div>
+</footer>
+
+<a class="wa" href="#" aria-label="WhatsApp" onclick="toast('Abre el WhatsApp de Apola');return false"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.5-.3z"/></svg></a>
+<div class="toast" id="toast"></div>
+
+<script>
+const $=s=>document.querySelector(s);
+const fmt=n=>'$'+Math.round(n).toLocaleString('es-AR');
+const T5='S M L XL XXL';
+const bk=[
+ {n:'Corpiño Filipa coffe',p:59900,img:'img/p56.jpg',b:'SS27'},
+ {n:'Corpiño Bruma barolo',p:47500,img:'img/p58.jpg',b:'SS27'},
+ {n:'Corpiño Mediterraneo textura alecrim',p:53900,img:'img/p0.jpg',b:'Textura'},
+ {n:'Corpiño Costa textura cappuchino',p:59900,img:'img/p1.jpg'},
+ {n:'Bombacha Bruma azul metalizado',p:39900,img:'img/p2.jpg',b:'Metalizado'},
+ {n:'Corpiño Pacifico galapagos',p:47500,img:'img/p7.jpg'},
+ {n:'Corpiño Persico mango',p:36400,img:'img/p11.jpg',b:'Last chance',r:1},
+ {n:'Corpiño Kai textura negro',p:53900,img:'img/p3.jpg'},
+ {n:'Entera Tamisa azul',p:92000,img:'img/p55.jpg',b:'Entera'}
+];
+const ac=[
+ {n:'Top Lirio celeste',p:44900,img:'img/p15.jpg',c:'top',b:'Set'},
+ {n:'Short Aria celeste',p:42900,img:'img/p14.jpg',c:'cal'},
+ {n:'Biker Lirio oliva',p:39900,img:'img/p22.jpg',c:'cal'},
+ {n:'Top Jazmín gris topo',p:44900,img:'img/p17.jpg',c:'top'},
+ {n:'Top Capri cherry',p:31600,img:'img/p25.jpg',c:'top',b:'Last chance',r:1},
+ {n:'Biker Lirio cherry',p:31920,img:'img/p24.jpg',c:'cal'},
+ {n:'Campera Impact vison',p:85000,img:'img/p26.jpg',c:'buz',b:'Nuevo'},
+ {n:'Buzo Pulse corto gris',p:68900,img:'img/p28.jpg',c:'buz'},
+ {n:'Buzo Quiet moca',p:72900,img:'img/p33.jpg',c:'buz'},
+ {n:'Jogging Quiet moca',p:69980,img:'img/p34.jpg',c:'pan'},
+ {n:'Remera Soft chocolate',p:46800,img:'img/p27.jpg',c:'top'}
+];
+const card=x=>`<article class="card"><div class="im"><img src="${x.img}" alt="${x.n}" loading="lazy">${x.b?`<span class="badge${x.r?' r':''}">${x.b}</span>`:''}<button class="add" aria-label="Agregar" onclick="toast('${x.n} · elegí tu talle')"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button></div><div class="tl">${(x.t||(x.c?'S M L':T5)).split(' ').map(t=>`<i>${t}</i>`).join('')}</div><h4>${x.n}</h4><div class="pr">${fmt(x.p)}</div><div class="tr"><b>${fmt(x.p*.9)}</b> con transferencia <small>−10%</small></div><div class="cu">6 x ${fmt(x.p/6)} sin interés</div></article>`;
+$('#rBk').innerHTML=bk.map(card).join('');
+const drawAc=t=>{$('#rAc').innerHTML=ac.filter(x=>t==='all'||x.c===t).map(card).join('');$('#rAc').scrollLeft=0};
+drawAc('all');
+document.querySelectorAll('#tabsAc button').forEach(b=>b.onclick=()=>{document.querySelectorAll('#tabsAc button').forEach(o=>o.classList.toggle('on',o===b));drawAc(b.dataset.t)});
+const combos=[
+ {n:'Filipa coffe',a:['Corpiño',59900,'img/p56.jpg'],b:['Bombacha',45900,'img/p57.jpg']},
+ {n:'Bruma barolo',a:['Corpiño',47500,'img/p58.jpg'],b:['Bombacha',39900,'img/p59.jpg']},
+ {n:'Kai textura cappuchino',a:['Corpiño',53900,'img/p39.jpg'],b:['Bombacha',45900,'img/p40.jpg']}
+];
+const szRow=(lab,k,i)=>`<span>${lab}</span><div class="op">${T5.split(' ').map(t=>`<button class="${t==(k==='a'?'L':'M')?'on':''}" data-c="${i}" data-k="${k}">${t}</button>`).join('')}</div>`;
+$('#combos').innerHTML=combos.map((c,i)=>{const tot=c.a[1]+c.b[1];return `<div class="cb"><div class="two"><div><img src="${c.a[2]}" alt="" loading="lazy"><span>${c.a[0]}</span></div><div><img src="${c.b[2]}" alt="" loading="lazy"><span>${c.b[0]}</span></div></div><h4>Bikini ${c.n}</h4><p style="font-size:12px;color:var(--mut);margin:-4px 0 10px">Corpiño ${fmt(c.a[1])} + bombacha ${fmt(c.b[1])}</p><div class="sz">${szRow('Talle de arriba','a',i)}${szRow('Talle de abajo','b',i)}</div><div class="tot"><div><b>${fmt(tot)}</b><small>${fmt(tot*.9)} con transferencia</small></div><button class="btn dark" onclick="cbAdd(${i})">Agregar</button></div></div>`}).join('');
+document.querySelectorAll('.cb .op button').forEach(b=>b.onclick=()=>{b.parentNode.querySelectorAll('button').forEach(o=>o.classList.toggle('on',o===b))});
+function cbAdd(i){const cb=document.querySelectorAll('.cb')[i];const s=[...cb.querySelectorAll('.op')].map(o=>o.querySelector('.on').textContent);toast(`Bikini ${combos[i].n} · arriba ${s[0]} · abajo ${s[1]}`)}
+const tk=['<b>10% OFF</b> con transferencia','<b>3 y 6 cuotas</b> sin interés','<b>Envío gratis</b> desde $150.000','<b>Hasta 5 talles:</b> combiná arriba y abajo','<b>Nueva colección</b> Fresca SS27'];
+$('#tk').innerHTML=[...tk,...tk,...tk,...tk].map(t=>`<span>${t}</span>`).join('');
+const ts=[
+ ['Sofía M.','Castelar','Por fin una bikini que me queda bien arriba y abajo: me llevé corpiño L y bombacha M.','img/p56.jpg'],
+ ['Camila R.','CABA','La textura en persona es hermosa y no se corre en el agua. Ya voy por la segunda.','img/p1.jpg'],
+ ['Valentina G.','Rosario','El set Lirio es comodísimo, lo uso para entrenar y para salir. Llegó rapidísimo.','img/p15.jpg'],
+ ['Lucía P.','Mendoza','Me asesoraron por WhatsApp con el talle y acertaron. Atención divina.','img/p58.jpg'],
+ ['Martina S.','Mar del Plata','La entera Tamisa sostiene un montón y el color es increíble. Calidad de verdad.','img/p55.jpg'],
+ ['Agustina F.','La Plata','El buzo Quiet es suavecito y el calce es perfecto. Con el 10% por transferencia, un golazo.','img/p33.jpg']
+];
+const tc=t=>`<div class="tc"><div class="st">★★★★★</div><p>“${t[2]}”</p><div class="who"><img src="${t[3]}" alt=""><div><b>${t[0]}</b><span>${t[1]} · Compra verificada</span></div></div></div>`;
+$('#tst').innerHTML=[...ts,...ts].map(tc).join('');
+document.querySelectorAll('.nav-ar button').forEach(b=>b.onclick=()=>{const r=document.getElementById(b.dataset.r);r.scrollBy({left:r.clientWidth*.75*b.dataset.d,behavior:'smooth'})});
+let tt;function toast(m){const t=$('#toast');t.textContent=m;t.classList.add('on');clearTimeout(tt);tt=setTimeout(()=>t.classList.remove('on'),2000)}
+const hdr=document.querySelector('header');addEventListener('scroll',()=>hdr.classList.toggle('sc',scrollY>innerHeight*.6),{passive:true});
+const segs=document.querySelectorAll('[data-s]'),navs=document.querySelectorAll('.hd nav a');
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){const id='#'+e.target.id;segs.forEach(s=>s.classList.toggle('on',s.getAttribute('href')===id));navs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')===id&&a.textContent!=='Indumentaria'))}}),{rootMargin:'-45% 0px -50% 0px'}).observe($('#banio'));
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){segs.forEach(s=>s.classList.toggle('on',s.getAttribute('href')==='#active'));navs.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#active'&&a.textContent==='Activewear'))}}),{rootMargin:'-45% 0px -50% 0px'}).observe($('#active'));
+</script>
+</body>
+</html>
